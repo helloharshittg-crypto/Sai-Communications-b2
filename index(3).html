@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101b35">
+  <meta name="description" content="Sai Communication, B-1/235 Main Road, Yamuna Vihar, Delhi. Contact, visit and connect with us.">
+  <title>Sai Communication | Yamuna Vihar, Delhi</title>
+  <style>
+    :root{--navy:#101b35;--navy2:#172d55;--blue:#2563eb;--cyan:#22d3ee;--ink:#172033;--muted:#68758b;--bg:#f4f7fc;--white:#fff}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Arial,Helvetica,sans-serif;color:var(--ink);background:var(--bg)}a{text-decoration:none;color:inherit}
+    .topbar{background:#0b1429;color:#dbe7fb;padding:10px 6%;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:13px}
+    header{position:sticky;top:0;z-index:10;background:#ffffffed;backdrop-filter:blur(12px);box-shadow:0 5px 24px #101b3510}
+    nav{max-width:1180px;margin:auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+    .brand{display:flex;align-items:center;gap:12px;color:var(--navy);font-weight:900;letter-spacing:.4px}.logo{width:46px;height:46px;flex:none;border-radius:15px;background:linear-gradient(135deg,#2563eb,#22d3ee);display:grid;place-items:center;color:white;font-size:20px;font-weight:950;box-shadow:0 7px 18px #2563eb35}
+    .brand-name{font-size:16px}.navlinks{display:flex;gap:25px;font-size:14px;font-weight:750}.navlinks a:hover{color:var(--blue)}
+    .hero{position:relative;overflow:hidden;color:#fff;padding:86px 7% 66px;background:radial-gradient(ellipse at 82% 12%,#315a9c 0,transparent 34%),radial-gradient(ellipse at 10% 100%,#123c67 0,transparent 38%),linear-gradient(125deg,#0b1429,#172d55 62%,#102b50);min-height:520px;display:flex;align-items:center}
+    .hero:after{content:"SC";position:absolute;right:7%;bottom:-65px;font-size:clamp(170px,27vw,360px);font-weight:950;letter-spacing:-20px;color:#ffffff08;pointer-events:none}
+    .hero-inner{max-width:1120px;width:100%;margin:auto;position:relative;z-index:1}.eyebrow{display:inline-flex;align-items:center;gap:9px;color:#7cecff;font-size:12px;font-weight:900;letter-spacing:2.5px;text-transform:uppercase}.eyebrow:before{content:"";width:26px;height:2px;background:var(--cyan)}
+    h1{font-size:clamp(43px,7vw,78px);line-height:.99;letter-spacing:-2px;margin:20px 0 17px;font-weight:950}.hero .highlight{color:#70e8fa}.hero p{max-width:620px;color:#d8e5f8;font-size:17px;line-height:1.75;margin:0}
+    .social-links{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.social-btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 18px;border-radius:13px;color:#fff;font-size:14px;font-weight:850;box-shadow:0 6px 18px #07122535;transition:transform .2s,filter .2s}.social-btn:hover{transform:translateY(-3px);filter:brightness(1.06)}.instagram{background:linear-gradient(115deg,#833ab4,#fd1d1d,#fcb045)}.whatsapp{background:#25d366;color:#073b20}.google{background:#fff;color:#202124}.facebook{background:#1877f2}.google-g{font-weight:950;font-size:18px;background:conic-gradient(from -45deg,#4285f4 0 25%,#34a853 25% 50%,#fbbc05 50% 75%,#ea4335 75%);-webkit-background-clip:text;background-clip:text;color:transparent}
+    section{padding:76px 7%}.wrap{max-width:1080px;margin:auto}.section-kicker{font-size:12px;color:var(--blue);font-weight:900;letter-spacing:2px;text-transform:uppercase}.section-title{font-size:clamp(30px,4.5vw,45px);letter-spacing:-1px;color:var(--navy);margin:12px 0}.section-desc{max-width:720px;color:var(--muted);line-height:1.8;margin:0}
+    .experience{background:#fff}.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:32px}.feature{padding:26px;border:1px solid #e7edf6;border-radius:20px;background:linear-gradient(160deg,#fff,#f8fbff);box-shadow:0 12px 32px #15294b09}.feature-icon{width:48px;height:48px;border-radius:15px;background:#e9f5ff;color:#2563eb;display:grid;place-items:center;font-size:23px;font-weight:900}.feature h3{margin:18px 0 8px;color:var(--navy)}.feature p{font-size:14px;line-height:1.75;color:var(--muted);margin:0}
+    .contact{background:#fff}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:30px}.contact-box{background:#f8faff;border:1px solid #e5edf8;border-radius:19px;padding:25px}.contact-box h3{margin:0 0 10px;color:var(--navy);font-size:19px}.contact-box p{color:var(--muted);line-height:1.75;margin:7px 0}.contact-box a.text-link{color:var(--blue);font-weight:800}.contact-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}.contact-btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 17px;border-radius:11px;font-size:14px;font-weight:850}.call-btn{background:#e8efff;color:#1d4ed8}.wa-btn{background:#25d366;color:#073b20}.map-btn{display:inline-flex;margin-top:9px;background:#e8efff;color:#1d4ed8;padding:11px 15px;border-radius:10px;font-weight:800;font-size:13px}.wide{grid-column:1/-1}
+    footer{background:#0b1429;color:#dbe7fb;text-align:center;padding:29px 15px;font-size:13px;line-height:1.9}footer strong{color:#fff;letter-spacing:1px}
+    @media(max-width:760px){.topbar{font-size:12px;padding:9px 5%}nav{padding:12px 5%}.brand-name{font-size:13px}.logo{width:42px;height:42px}.navlinks{gap:13px;font-size:12px}.hero{padding:70px 6% 58px;min-height:0}.hero p{font-size:15px}.social-links{gap:10px}.social-btn{padding:12px 14px;font-size:12px}.feature-grid{grid-template-columns:1fr}.contact-grid{grid-template-columns:1fr}.wide{grid-column:auto}section{padding:62px 6%}}
+    @media(max-width:390px){.brand-name{font-size:11px}.navlinks{gap:9px;font-size:11px}.social-btn{flex:1 1 calc(50% - 10px)}}
+  </style>
+</head>
+<body>
+  <div class="topbar"><span>📍 Yamuna Vihar, Delhi</span><span>☎ +91 99908 30006</span></div>
+  <header><nav>
+    <a class="brand" href="#home" aria-label="Sai Communication home"><span class="logo">SC</span><span class="brand-name">SAI COMMUNICATION</span></a>
+    <div class="navlinks"><a href="#home">Home</a><a href="#about">About</a><a href="#contact">Contact</a></div>
+  </nav></header>
+  <main>
+    <section class="hero" id="home"><div class="hero-inner">
+      <div class="eyebrow">Welcome to Sai Communication</div>
+      <h1>SAI <span class="highlight">COMMUNICATION</span></h1>
+      <p>Your local communication store in Yamuna Vihar, Delhi. Connect with us, explore our information and get in touch with our team.</p>
+      <div class="social-links" aria-label="Social media links">
+        <a class="social-btn instagram" href="https://www.instagram.com/sai.comm.0006/" target="_blank" rel="noopener">◎ Instagram ↗</a>
+        <a class="social-btn whatsapp" href="https://wa.me/919990830006" target="_blank" rel="noopener">☏ WhatsApp ↗</a>
+        <a class="social-btn google" href="https://search.google.com/local/writereview?placeid=ChIJ6XIejMf9DDkRRhlYWUuW8rE" target="_blank" rel="noopener"><span class="google-g">G</span> Google Reviews ↗</a>
+        <a class="social-btn facebook" href="https://www.facebook.com/share/1ABVM2FJsn/" target="_blank" rel="noopener">f Facebook ↗</a>
+      </div>
+    </div></section>
+
+    <section class="experience" id="about"><div class="wrap">
+      <div class="section-kicker">Connect · Explore · Experience</div>
+      <h2 class="section-title">Welcome to Sai Communication</h2>
+      <p class="section-desc">We are located at Yamuna Vihar, Delhi. Reach us directly, find our shop easily, and share your experience with us.</p>
+      <div class="feature-grid">
+        <article class="feature"><div class="feature-icon">⌖</div><h3>Visit Our Store</h3><p>Find us on Main Road, opposite Govt Sarvodaya Vidyalaya, Block B, Yamuna Vihar.</p></article>
+        <article class="feature"><div class="feature-icon">✦</div><h3>Stay Connected</h3><p>Follow our social pages and use the quick links above to connect with Sai Communication.</p></article>
+        <article class="feature"><div class="feature-icon">★</div><h3>Share Your Feedback</h3><p>Your Google review helps people discover our store and helps us serve you better.</p></article>
+      </div>
+    </div></section>
+
+    <section class="contact" id="contact"><div class="wrap">
+      <div class="section-kicker">We are here to help</div><h2 class="section-title">Contact & Location</h2>
+      <p class="section-desc">Call us, message us on WhatsApp, or visit our store at the address below.</p>
+      <div class="contact-grid">
+        <div class="contact-box"><h3>Contact Us</h3><p>Phone: +91 99908 30006</p><div class="contact-actions"><a class="contact-btn call-btn" href="tel:+919990830006">☎ Call Now</a><a class="contact-btn wa-btn" href="https://wa.me/919990830006" target="_blank" rel="noopener">☏ WhatsApp Now</a></div></div>
+        <div class="contact-box"><h3>Our Address</h3><p>B-1/235, Main Road, Opposite Govt Sarvodaya Vidyalaya, Block B, Yamuna Vihar, Delhi 110053.</p><a class="map-btn" href="https://www.google.com/maps/search/?api=1&query=B-1%2F235%2C%20Main%20Road%2C%20Yamuna%20Vihar%2C%20Delhi%20110053" target="_blank" rel="noopener">Get Directions ↗</a></div>
+      </div>
+    </div></section>
+  </main>
+  <footer><strong>SAI COMMUNICATION</strong><br>Yamuna Vihar, Delhi 110053<br>© 2026 Sai Communication. All rights reserved.</footer>
+</body>
+</html>
